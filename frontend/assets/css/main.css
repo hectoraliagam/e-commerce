@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@font-face {
+  font-family: 'Inter';
+  src: url(@/assets/fonts/Inter/Inter-VariableFont.ttf) format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url(@/assets/fonts/Poppins/Poppins-ExtraBoldItalic.ttf) format('truetype');
+  font-weight: 900;
+  font-style: italic;
+}
+
+:root {
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Poppins", serif;
+}
